@@ -1,4 +1,4 @@
-# Twitter Sentiment Analysis with Spark MLlib
+# Twitter Sentiment Analysis with Spark MLlib [![HitCount](https://hitt.herokuapp.com/P7h/p7hb-docker-mllib-twitter-sentiment-wiki.svg)](https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis/wiki/Blog)
 
 > #### Note:
 I had actually written this as a blog post, but unfortunately I managed to corrupt my Octopress GitHub repo. :anguished: :weary: :rage: So till the time I salvage it, I thought of adding this as a wiki here on GitHub itself. 
