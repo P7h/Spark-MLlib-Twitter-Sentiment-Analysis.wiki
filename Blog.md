@@ -1,7 +1,7 @@
 # Twitter Sentiment Analysis with Spark MLlib [![HitCount](https://hitt.herokuapp.com/P7h/p7hb-docker-mllib-twitter-sentiment-wiki.svg)](https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis/wiki/Blog)
 
 > #### Note:
-I had actually written this as a blog post, but unfortunately I managed to corrupt my Octopress GitHub repo. :anguished: :weary: :rage: So till the time I salvage it, I thought of adding this as a wiki here on GitHub itself. 
+I had actually written this as a blog post on my [personal website](http://P7h.org "» P7h.org"), but unfortunately I managed to corrupt my Octopress GitHub repo. :anguished: :weary: :rage: So, till the time I salvage it, I thought of adding this as a wiki here on GitHub itself. 
 
 In this blog post we will look at how Apache Spark can be used for analysing Twitter sentiment in real-time using Spark's libraries for MLlib, Streaming and SQL. We will also visualize the sentiment on a world map.
 
