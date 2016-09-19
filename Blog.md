@@ -1,4 +1,4 @@
-# Twitter Sentiment Analysis with Spark MLlib [![HitCount](https://hitt.herokuapp.com/P7h/p7hb-docker-mllib-twitter-sentiment-wiki.svg)](https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis/wiki/Blog)
+# Twitter Sentiment Analysis with Spark MLlib [![HitCount](https://hitt.herokuapp.com/P7h/p7hb-docker-mllib-twitter-sentiment-wiki.svg)](https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-Analysis/wiki/Home)
 
 > #### Note:
 I had actually written this as a blog post on my [personal website](http://P7h.org "» P7h.org"), but unfortunately I managed to corrupt my Octopress GitHub repo. :anguished: :weary: :rage: So, till the time I salvage it, I thought of adding this as a wiki here on GitHub itself. 
@@ -9,7 +9,7 @@ I have created a project to analyse and visualize sentiment of tweets in real-ti
 
 At a very high level, this blog post covers [or rather touches] each of the following broad topics:
 
-* Distributed Processing » Apache Spark
+* Distributed Stream Processing » Apache Spark
 * Machine Learning » Naive Bayes Classifier [Apache Spark MLlib implementation]
 * Visualization » Sentiment visualization on a World map using Datamaps
 * DevOps » Docker Hub and Docker Image
@@ -206,11 +206,13 @@ Please refer to [`app.py`](https://github.com/P7h/Spark-MLlib-Twitter-Sentiment-
 
 ## Further work and improvement areas
 * Visualization could be completely scrapped for something better and UX needs a lot of uplifting.
-* Use Spark wrapper for [Stanford CoreNLP](https://spark-packages.org/package/databricks/spark-corenlp "» Spark Packages official website") and reduce the boilerplate code further.
-* Improve prediction accuracy by incorporating a better training dataset.
-* Update the project to Spark v2.0.
-	* Push out RDDs and use `org.apache.spark.ml` package; hello DataFrames and Datasets!
+* Use Spark package / wrapper for [Stanford CoreNLP](https://spark-packages.org/package/databricks/spark-corenlp "» Spark Packages official website") and reduce the boilerplate code further.
+* Current prediction accuracy is ~80%. Prediction accuracy needs to be rethinked about and probably a better dataset should be used for creating the model.
+* Update the project to Apache Spark v2.0.
+	* Push out RDDs; hello DataFrames and Datasets!
+	* And also use `org.apache.spark.ml` package.
 	* Speed gains too!
+* Also processing and predicting non-English tweets too could be taken up in future.
 * Add or update comments in the code where necessary.
 
 
